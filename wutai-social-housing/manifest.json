@@ -1,0 +1,8 @@
+{
+  "name": "五泰房屋社會住宅租金",
+  "short_name": "五泰社宅",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2c3e50"
+}

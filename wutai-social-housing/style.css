@@ -1,0 +1,39 @@
+body {
+  background:#f2f2f2;
+  font-family: system-ui;
+}
+#card {
+  max-width:420px;
+  background:#fff;
+  margin:20px auto;
+  padding:16px;
+  border-radius:14px;
+}
+.logo {
+  max-width:120px;
+  display:block;
+  margin:0 auto;
+  opacity:.85;
+}
+h1 { text-align:center; }
+label { display:block; margin-top:12px; }
+select,input,button {
+  width:100%;
+  padding:10px;
+  margin-top:4px;
+}
+#govRent {
+  margin:12px 0;
+  font-weight:bold;
+}
+#total {
+  text-align:center;
+  font-size:22px;
+}
+button {
+  background:#2c3e50;
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  margin-top:16px;
+}
